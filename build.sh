@@ -22,7 +22,7 @@ rm -rf "$OUT" 2>/dev/null || {
 mkdir -p "$OUT/classes" "$OUT/test-classes" "$OUT/dist"
 
 echo "[1/4] 컴파일"
-javac -encoding UTF-8 --release 17 -Xlint:all,-serial,-this-escape -d "$OUT/classes" \
+javac -encoding UTF-8 --release 17 -Xlint:all,-serial -d "$OUT/classes" \
       $(find src/main/java -name '*.java')
 cp -r src/main/resources/. "$OUT/classes/"
 
