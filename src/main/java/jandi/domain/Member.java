@@ -6,6 +6,8 @@ package jandi.domain;
  * <p>{@code gitAuthor}는 이 팀원이 git 커밋에 남기는 작성자 이름 또는 이메일이다.
  * 여러 개를 쓰면 {@code ;}로 구분한다.</p>
  *
+ * <p>Team role: Common (shared by all members), see the Checkpoint 2 work distribution.
+ *
  * @author Team 3
  * @version 0.1
  */

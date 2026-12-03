@@ -6,6 +6,8 @@ import java.util.List;
 /**
  * 아주 작은 CSV 읽기·쓰기 도구. 쉼표, 따옴표, 줄바꿈이 든 값은 따옴표로 감싼다.
  *
+ * <p>Team role: BE-A (김영광, 223274), see the Checkpoint 2 work distribution.
+ *
  * @author Team 3
  * @version 0.1
  */

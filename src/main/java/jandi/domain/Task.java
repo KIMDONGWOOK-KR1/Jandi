@@ -5,6 +5,8 @@ import java.time.LocalDateTime;
 /**
  * 할 일 하나. 목장에서는 양 한 마리로 보인다.
  *
+ * <p>Team role: Common (shared by all members), see the Checkpoint 2 work distribution.
+ *
  * @author Team 3
  * @version 0.1
  */

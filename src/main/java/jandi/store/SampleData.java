@@ -22,6 +22,8 @@ import java.util.Map;
 /**
  * 시연용 샘플. 할 일 몇 개와, 팀원 4명의 커밋이 든 예시 git 저장소를 만든다.
  *
+ * <p>Team role: BE-A (김영광, 223274), see the Checkpoint 2 work distribution.
+ *
  * @author Team 3
  * @version 0.1
  */
