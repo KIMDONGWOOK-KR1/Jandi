@@ -12,8 +12,6 @@ import java.util.stream.Collectors;
 /**
  * 할 일을 추가하고, 완료하고, 제출한다. 자기 할 일만 바꿀 수 있다.
  *
- * <p>Team role: BE-A (김영광, 223274), see the Checkpoint 2 work distribution.
- *
  * @author Team 3
  * @version 0.1
  */

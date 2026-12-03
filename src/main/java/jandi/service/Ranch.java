@@ -13,8 +13,6 @@ import java.util.Map;
 /**
  * 목장. 저장소, 할 일 서비스, git 기여도를 한데 묶어 화면에 내주는 창구이다.
  *
- * <p>Team role: Common (shared by all members), except the git part (BE-B), see the Checkpoint 2 work distribution.
- *
  * @author Team 3
  * @version 0.1
  */

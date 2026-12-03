@@ -3,8 +3,6 @@ package jandi.domain;
 /**
  * 할 일(양)의 상태.
  *
- * <p>Team role: Common (shared by all members), see the Checkpoint 2 work distribution.
- *
  * @author Team 3
  * @version 0.1
  */

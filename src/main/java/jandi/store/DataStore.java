@@ -32,8 +32,6 @@ import java.util.Optional;
  * <tr><td>log.csv</td><td>작업 로그</td></tr>
  * </table>
  *
- * <p>Team role: BE-A (김영광, 223274), see the Checkpoint 2 work distribution.
- *
  * @author Team 3
  * @version 0.1
  */
